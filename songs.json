@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Lagu Pertama",
+    "artist": "Artis Saya",
+    "url": "https://drive.google.com/uc?export=download&id=1T4lQFqKo_M2kxXl7A_jWPmatsDL9b0Mu"
+  },
+  {
+    "id": 2,
+    "title": "Lagu Kedua",
+    "artist": "Artis Saya",
+    "url": "https://drive.google.com/uc?export=download&id=1iJnsH_eunvfGF554vsydC8skwwkkH9Mc"
+  }
+]
